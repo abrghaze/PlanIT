@@ -78,5 +78,5 @@ flutter {
 }
 
 dependencies {
-    implementation("androidx.biometric:biometric:1.1.0")
+    implementation("androidx.biometric:biometric:1.4.0")
 }
